@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/cgvbuild/static/css/main.31e74fcb.css",
+    "main.js": "/cgvbuild/static/js/main.6c05f5a5.js",
+    "static/media/MaincontentBg.png": "/cgvbuild/static/media/MaincontentBg.40ef1f56a055446df1be.png",
+    "index.html": "/cgvbuild/index.html",
+    "main.31e74fcb.css.map": "/cgvbuild/static/css/main.31e74fcb.css.map",
+    "main.6c05f5a5.js.map": "/cgvbuild/static/js/main.6c05f5a5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31e74fcb.css",
+    "static/js/main.6c05f5a5.js"
+  ]
+}
